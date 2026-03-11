@@ -9,6 +9,9 @@ import { defineConfig } from "eslint/config"
 
 export default defineConfig([
   {
+    ignores: ["dist/**"],
+  },
+  {
     files: ["**/*.{ts,tsx}"],
     extends: [
       js.configs.recommended,
